@@ -64,8 +64,9 @@ names remain accessible through the entity link list. Frames are approximate.
 
 ## Deployment
 
-The `Publish VLMpedia` GitHub Actions workflow deploys pushes to `main` through
-GitHub Pages. Enable Pages with **GitHub Actions** as the publishing source.
+GitHub Pages publishes the repository's `main` branch from `/` (repository root).
+The `.nojekyll` file keeps this buildless static site unchanged. Pushes to `main`
+automatically update the website; no custom build workflow is needed.
 
 ## Attribution
 
