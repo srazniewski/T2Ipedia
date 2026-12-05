@@ -13,6 +13,14 @@ geos=json.loads((HERE/'data/geolocations.json').read_text(encoding='utf-8'))
 for path in ['data/entities','images/thumbs','vendor/images']:(HERE/path).mkdir(parents=True,exist_ok=True)
 mentions=collections.defaultdict(list);incoming=collections.defaultdict(list)
 byid={n['id']:n for n in state['nodes']}
+assertions=collections.defaultdict(list)
+# Reuse sentences already extracted during the earlier dataset work. Never
+# invoke a model or generate new assertions as part of the website build.
+for path in (HERE.parent/'work/short_paper_data').glob('assertions_*.json'):
+    raw=json.loads(path.read_text(encoding='utf-8'))
+    for assertion in raw.get('accepted',[]):
+        ident=assertion['source'];sentence=assertion['sentence']
+        if ident in ids and sentence not in assertions[ident]:assertions[ident].append(sentence)
 for m in state['mentions']:
     if m['source'] in ids:mentions[m['source']].append({'target':m['target'],'name':m['literal_name']})
     if m['source'] in ids and m['target'] in ids:incoming[m['target']].append({'source':m['source'],'name':byid[m['source']]['name']})
@@ -32,7 +40,7 @@ for n in nodes:
     width,height=Image.open(LAB/(ident+'.png')).size if has_image else (0,0)
     record={'id':ident,'name':n['name'],'depth':n['depth'],'status':n['status'],'hasImage':has_image,'unknown':n.get('unknown_subject',False),'parent':n.get('first_parent'),'geo':geos[ident]}
     catalog.append(record)
-    detail={'id':ident,'text':n.get('literal_text',''),'outgoing':mentions[ident],'incoming':incoming[ident],'boxes':boxes,'width':width,'height':height,'sha256':n.get('image_sha256'),'ocrMethod':data.get('method')}
+    detail={'id':ident,'text':n.get('literal_text',''),'assertions':assertions[ident],'outgoing':mentions[ident],'incoming':incoming[ident],'boxes':boxes,'width':width,'height':height,'sha256':n.get('image_sha256'),'ocrMethod':data.get('method')}
     (HERE/'data/entities'/(ident+'.json')).write_text(json.dumps(detail,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 stats={'entities':len(nodes),'images':sum(has_images.values()),'hotspots':hotspots,'imagesWithHotspots':with_boxes,'geo':dict(collections.Counter(g['kind'] for g in geos.values())),'mentionEdges':sum(1 for m in state['mentions'] if m['source'] in ids and m['target'] in ids)}
 (HERE/'data/catalog.json').write_text(json.dumps({'title':'VLMpedia','seed':'Paris','model':'black-forest-labs/flux-3-image-klein','scope':'First 100 discovered entities','stats':stats,'entities':catalog},ensure_ascii=False,separators=(',',':')),encoding='utf-8')

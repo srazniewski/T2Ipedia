@@ -14,7 +14,7 @@ or OpenRouter calls are made to prepare or run the website.
 - **Entity pages:** original generated infographics compressed as WebP, with
   red clickable OCR frames over names mentioned in each image.
 - **Navigation:** linked names, incoming links, discovery breadcrumbs, search,
-  image zoom, transcripts, downloads, and links back to the map.
+  stored assertion sentences, transcripts, downloads, and links back to the map.
 - Names outside the 100-entity pilot are displayed separately, without broken
   links or ungenerated pages.
 
