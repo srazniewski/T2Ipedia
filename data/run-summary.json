@@ -10,7 +10,8 @@
       "associated": 5170,
       "context": 32352
     },
-    "mentionEdges": 109482
+    "mentionEdges": 109482,
+    "statements": 75985
   },
   "filesizes_bytes": {
     "raw_png_images": 40040813053,
