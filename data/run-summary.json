@@ -1,37 +1,283 @@
 {
-  "description": "Continuation of the original Paris-seeded VLMpedia crawl with an additional USD20 allocation. All available infographics OCR-processed; all discovered surface labels assigned a direct, associated, or explicitly marked context map position.",
-  "additional_budget_usd": 20,
-  "additional_recorded_api_usd": 19.403421999999104,
-  "additional_conservative_api_bound_usd": 19.931421999999102,
+  "run_id": "to10k-ed1-numerals",
   "stats": {
-    "entities": 12268,
-    "images": 1876,
-    "hotspots": 24501,
-    "imagesWithHotspots": 1734,
+    "entities": 46986,
+    "images": 10000,
+    "hotspots": 124772,
+    "imagesWithHotspots": 9056,
     "geo": {
-      "direct": 3484,
-      "associated": 1587,
-      "context": 7197
+      "direct": 9464,
+      "associated": 5170,
+      "context": 32352
     },
-    "mentionEdges": 21843
+    "mentionEdges": 109482
   },
-  "timings_seconds": {
-    "elicitation_including_caption_reading": 9073.774745941162,
-    "local_ocr_active_total": 6024.310861110687,
-    "local_ocr_overlapped_with_elicitation": 5930.978887319565,
-    "local_ocr_final_pass": 93.33197379112244,
-    "geolocation": 341.75450587272644,
-    "web_preparation": 270.3035547733307
-  },
-  "timing_note": "Elicitation includes GPT-4.1-mini caption reading needed for recursion. Local OCR creates clickable image frames. Some OCR runs concurrently with elicitation; active OCR durations must not be added to elicitation wall time to infer total elapsed time.",
   "filesizes_bytes": {
-    "raw_png_images": 7538889188,
-    "raw_api_and_graph_records": 26315450,
-    "raw_kb_total": 7565204638,
-    "published_site": 491768987,
-    "published_images": 473273180,
-    "ocr_cache": 15752129,
-    "geolocation_cache": 529131494
+    "raw_png_images": 40040813053,
+    "published_site": 856989422,
+    "ocr_cache": 82458889,
+    "geolocation_cache": 1167737278
   },
-  "filesize_note": "Logical file sizes; excludes software dependencies and Git history. Raw KB consists of original PNGs, API records, ledger and graph. The website contains compressed WebP images."
+  "elicitation": {
+    "run_id": "to10k-ed1-numerals",
+    "started_utc": "2026-12-06T06:44:54.967884+00:00",
+    "started_epoch": 1796539494.9678843,
+    "additional_budget_usd": 130.0,
+    "target": 10000,
+    "baseline_actual_usd": 24.273429999999998,
+    "baseline_bound_usd": 24.86743,
+    "baseline_elicited": 1818,
+    "workers": 32,
+    "progress": {
+      "elicited": 10000,
+      "target": 10000,
+      "new_elicited": 8182,
+      "entities": 46986,
+      "queued": 36910,
+      "aliases": 4668,
+      "additional_recorded_usd": 105.982501,
+      "additional_bound_usd": 108.916501,
+      "elapsed_seconds": 36212.4638838768,
+      "updated_utc": "2026-12-06T16:48:27.431768+00:00"
+    },
+    "complete": true,
+    "target_reached": true,
+    "finished_utc": "2026-12-06T16:48:26.344206+00:00",
+    "wall_seconds": 36211.3763217926
+  },
+  "processing_stages": {
+    "ocr_0": [
+      {
+        "started_epoch": 1796539494.826041,
+        "wall_seconds": 24.78213596343994,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T06:45:19.608176+00:00"
+      }
+    ],
+    "ocr_1": [
+      {
+        "started_epoch": 1796540455.5568237,
+        "wall_seconds": 2158.524188518524,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T07:36:54.081012+00:00"
+      }
+    ],
+    "ocr_2": [
+      {
+        "started_epoch": 1796542618.6878746,
+        "wall_seconds": 10.515326261520386,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T07:37:09.203200+00:00"
+      }
+    ],
+    "ocr_3": [
+      {
+        "started_epoch": 1796543360.2295082,
+        "wall_seconds": 2874.87318444252,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T08:37:15.102692+00:00"
+      }
+    ],
+    "ocr_4": [
+      {
+        "started_epoch": 1796546246.9732585,
+        "wall_seconds": 57.9710636138916,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T08:38:24.944322+00:00"
+      }
+    ],
+    "ocr_5": [
+      {
+        "started_epoch": 1796546987.8877003,
+        "wall_seconds": 1596.5549807548523,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T09:16:24.442681+00:00"
+      }
+    ],
+    "ocr_6": [
+      {
+        "started_epoch": 1796548592.3948102,
+        "wall_seconds": 83.62089252471924,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T09:17:56.015702+00:00"
+      }
+    ],
+    "ocr_7": [
+      {
+        "started_epoch": 1796549393.5963252,
+        "wall_seconds": 3031.3580079078674,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T10:20:24.954333+00:00"
+      }
+    ],
+    "ocr_8": [
+      {
+        "started_epoch": 1796552425.853728,
+        "wall_seconds": 168.77049088478088,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T10:23:14.624219+00:00"
+      }
+    ],
+    "ocr_9": [
+      {
+        "started_epoch": 1796553551.4594097,
+        "wall_seconds": 2241.7195444107056,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T11:16:33.178954+00:00"
+      }
+    ],
+    "ocr_10": [
+      {
+        "started_epoch": 1796555802.3813725,
+        "wall_seconds": 14.111394166946411,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T11:16:56.492766+00:00"
+      }
+    ],
+    "ocr_11": [
+      {
+        "started_epoch": 1796556603.7601597,
+        "wall_seconds": 2546.8546974658966,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T12:12:30.614857+00:00"
+      }
+    ],
+    "ocr_12": [
+      {
+        "started_epoch": 1796559155.7487342,
+        "wall_seconds": 217.82764744758606,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T12:16:13.576381+00:00"
+      }
+    ],
+    "ocr_13": [
+      {
+        "started_epoch": 1796559977.7150774,
+        "wall_seconds": 2386.3914382457733,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T13:06:04.106515+00:00"
+      }
+    ],
+    "ocr_14": [
+      {
+        "started_epoch": 1796562370.190612,
+        "wall_seconds": 25.741700172424316,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T13:06:35.932312+00:00"
+      }
+    ],
+    "ocr_15": [
+      {
+        "started_epoch": 1796563191.7908454,
+        "wall_seconds": 1970.9555344581604,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T13:52:42.746379+00:00"
+      }
+    ],
+    "ocr_16": [
+      {
+        "started_epoch": 1796565163.0276828,
+        "wall_seconds": 104.43247127532959,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T13:54:27.460154+00:00"
+      }
+    ],
+    "ocr_17": [
+      {
+        "started_epoch": 1796566245.858856,
+        "wall_seconds": 1476.1622879505157,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T14:35:22.021143+00:00"
+      }
+    ],
+    "ocr_18": [
+      {
+        "started_epoch": 1796567734.4624066,
+        "wall_seconds": 115.61458587646484,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T14:37:30.076992+00:00"
+      }
+    ],
+    "ocr_19": [
+      {
+        "started_epoch": 1796568636.9795375,
+        "wall_seconds": 1385.9057984352112,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T15:13:42.885335+00:00"
+      }
+    ],
+    "ocr_20": [
+      {
+        "started_epoch": 1796570025.5912077,
+        "wall_seconds": 133.03322100639343,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T15:15:58.624428+00:00"
+      }
+    ],
+    "ocr_21": [
+      {
+        "started_epoch": 1796570948.4556916,
+        "wall_seconds": 1839.3855147361755,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T15:59:47.841206+00:00"
+      }
+    ],
+    "ocr_22": [
+      {
+        "started_epoch": 1796572800.992828,
+        "wall_seconds": 224.78030586242676,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T16:03:45.773133+00:00"
+      }
+    ],
+    "ocr_23": [
+      {
+        "started_epoch": 1796573744.2583776,
+        "wall_seconds": 1149.4736387729645,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T16:34:53.732016+00:00"
+      }
+    ],
+    "ocr_24": [
+      {
+        "started_epoch": 1796574912.2540746,
+        "wall_seconds": 46.12279558181763,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T16:35:58.376870+00:00"
+      }
+    ],
+    "ocr_final": [
+      {
+        "started_epoch": 1796575714.6538205,
+        "wall_seconds": 443.2950186729431,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T16:55:57.948839+00:00"
+      }
+    ],
+    "geolocation": [
+      {
+        "started_epoch": 1796576157.9488392,
+        "wall_seconds": 904.6195180416107,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T17:11:02.568357+00:00"
+      }
+    ],
+    "export": [
+      {
+        "started_epoch": 1796577065.2512558,
+        "wall_seconds": 750.8496632575989,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T17:23:36.100919+00:00"
+      }
+    ],
+    "validation": [
+      {
+        "started_epoch": 1796577816.100919,
+        "wall_seconds": 336.7766447067261,
+        "exit_code": 0,
+        "finished_utc": "2026-12-06T17:29:12.877563+00:00"
+      }
+    ]
+  },
+  "note": "OCR partly overlaps elicitation. Raw PNGs include retained archived duplicates. Frontier labels do not appear on the map."
 }
