@@ -1,1 +1,1 @@
-{"id":"q6930","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q0981","name":"Loch Ness"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q6930","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q0981","name":"Loch Ness"},{"source":"q1801","name":"Versalalt"},{"source":"q3335","name":"Hohenzollern Bridge"},{"source":"q6865","name":"Ness & Muddus"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
