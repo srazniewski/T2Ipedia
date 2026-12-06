@@ -1,1 +1,1 @@
-{"id":"q2979","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q0376","name":"European"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q2979","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q0376","name":"European"},{"source":"q3018","name":"Magna Graecia"},{"source":"q3651","name":"Agrigento"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
