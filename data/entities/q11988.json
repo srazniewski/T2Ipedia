@@ -1,1 +1,1 @@
-{"id":"q11988","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1857","name":"Royal Society"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11988","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1857","name":"Royal Society"},{"source":"q2971","name":"The European Commission"},{"source":"q7242","name":"City Hall"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

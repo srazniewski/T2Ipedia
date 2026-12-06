@@ -1,1 +1,1 @@
-{"id":"q12219","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1898","name":"Ville de Montréal"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q12219","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1898","name":"Ville de Montréal"},{"source":"q10101","name":"Tour de la Gauchetière"},{"source":"q10691","name":"Notre-Dame-de-la-Visitation"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

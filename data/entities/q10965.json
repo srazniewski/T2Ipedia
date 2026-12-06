@@ -1,1 +1,1 @@
-{"id":"q10965","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1661","name":"Savoy"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10965","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1661","name":"Savoy"},{"source":"q2188","name":"Chamonix-Mont-Blanc"},{"source":"q6441","name":"Pont du Mont-Blanc"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

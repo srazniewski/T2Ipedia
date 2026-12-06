@@ -1,1 +1,1 @@
-{"id":"q11725","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1806","name":"Fontaine de Marbre"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11725","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1806","name":"Fontaine de Marbre"},{"source":"q5905","name":"Louis-Philippe Ier"},{"source":"q7864","name":"Pierre Géraud"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

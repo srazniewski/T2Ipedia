@@ -1,1 +1,1 @@
-{"id":"q10347","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1561","name":"Basque"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10347","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1561","name":"Basque"},{"source":"q10311","name":"Euskal Herriko"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

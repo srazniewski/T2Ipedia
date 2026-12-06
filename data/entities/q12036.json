@@ -1,1 +1,1 @@
-{"id":"q12036","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1865","name":"Queen Victoria"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q12036","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1865","name":"Queen Victoria"},{"source":"q6662","name":"George IV"},{"source":"q6942","name":"Royal Arms of Great Britain"},{"source":"q8976","name":"Unionist"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

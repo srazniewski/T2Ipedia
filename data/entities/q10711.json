@@ -1,1 +1,1 @@
-{"id":"q10711","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1622","name":"Haut-Rhin"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10711","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1622","name":"Haut-Rhin"},{"source":"q3173","name":"Haïti"},{"source":"q6249","name":"Alpes-de-Haute-Provence"},{"source":"q6337","name":"Croisset"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

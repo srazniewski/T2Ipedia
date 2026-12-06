@@ -1,1 +1,1 @@
-{"id":"q10825","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1638","name":"Liège"},{"source":"q1642","name":"Charleroi"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10825","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1638","name":"Liège"},{"source":"q1642","name":"Charleroi"},{"source":"q6129","name":"Neuchâtel"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

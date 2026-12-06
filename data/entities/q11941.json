@@ -1,1 +1,1 @@
-{"id":"q11941","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1849","name":"The Teetotum"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11941","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1849","name":"The Teetotum"},{"source":"q7695","name":"Jamestown Island"},{"source":"q7698","name":"Captain John Smith"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

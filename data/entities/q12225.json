@@ -1,1 +1,1 @@
-{"id":"q12225","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1899","name":"St. Lawrence River"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q12225","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1899","name":"St. Lawrence River"},{"source":"q6947","name":"Nova Scotia"},{"source":"q8566","name":"West Yorkshire"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

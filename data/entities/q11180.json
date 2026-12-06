@@ -1,1 +1,1 @@
-{"id":"q11180","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1700","name":"Gascogne"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11180","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1700","name":"Gascogne"},{"source":"q2279","name":"Gascon"},{"source":"q4149","name":"Haute-Garonne"},{"source":"q6302","name":"Hautes-Pyrénées"},{"source":"q10582","name":"Périgueux"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

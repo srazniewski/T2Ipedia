@@ -1,1 +1,1 @@
-{"id":"q10819","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1638","name":"Liège"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10819","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1638","name":"Liège"},{"source":"q3413","name":"Roman province of Germania Inferior"},{"source":"q5269","name":"Gallia Belgica"},{"source":"q5886","name":"Saint-Bosolt"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

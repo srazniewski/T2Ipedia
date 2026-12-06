@@ -1,1 +1,1 @@
-{"id":"q10749","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1627","name":"Grand Ballon"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10749","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1627","name":"Grand Ballon"},{"source":"q9941","name":"Mont-Saint-Mine"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

@@ -1,1 +1,1 @@
-{"id":"q11010","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1670","name":"Louis-Auguste"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11010","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1670","name":"Louis-Auguste"},{"source":"q5544","name":"Marie Amélie"},{"source":"q8793","name":"Compiègne"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

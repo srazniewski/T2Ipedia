@@ -1,1 +1,1 @@
-{"id":"q10702","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1620","name":"Grand Est"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10702","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1620","name":"Grand Est"},{"source":"q4264","name":"Strasbourg Cathedral"},{"source":"q6673","name":"Tour gothique"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

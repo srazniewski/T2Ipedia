@@ -1,1 +1,1 @@
-{"id":"q10726","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1624","name":"Basel"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10726","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1624","name":"Basel"},{"source":"q8502","name":"Benjamin Constant"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

@@ -1,1 +1,1 @@
-{"id":"q10973","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1663","name":"Château de Bourbon"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10973","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1663","name":"Château de Bourbon"},{"source":"q6708","name":"Carlisle Castle"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

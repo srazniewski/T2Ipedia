@@ -1,1 +1,1 @@
-{"id":"q11156","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1697","name":"Tours"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11156","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1697","name":"Tours"},{"source":"q6385","name":"Sancerre"},{"source":"q7341","name":"Loire Valley Vineyards"},{"source":"q7396","name":"Château de Sully"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

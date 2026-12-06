@@ -1,1 +1,1 @@
-{"id":"q12068","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1873","name":"Marble Arch"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q12068","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1873","name":"Marble Arch"},{"source":"q6766","name":"King George III"},{"source":"q7761","name":"King's College"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

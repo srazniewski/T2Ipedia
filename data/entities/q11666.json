@@ -1,1 +1,1 @@
-{"id":"q11666","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1792","name":"United States Congress"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11666","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1792","name":"United States Congress"},{"source":"q7227","name":"Congress"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

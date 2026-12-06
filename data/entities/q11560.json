@@ -1,1 +1,1 @@
-{"id":"q11560","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1767","name":"Graz"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11560","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1767","name":"Graz"},{"source":"q3876","name":"Toledo"},{"source":"q4601","name":"Seicento"},{"source":"q6438","name":"17th century"},{"source":"q7764","name":"Opticks"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

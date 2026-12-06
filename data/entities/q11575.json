@@ -1,1 +1,1 @@
-{"id":"q11575","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1769","name":"Innsbruck"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11575","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1769","name":"Innsbruck"},{"source":"q5177","name":"Duchy of Milan"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

@@ -1,1 +1,1 @@
-{"id":"q10718","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1623","name":"Vosges"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10718","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1623","name":"Vosges"},{"source":"q6099","name":"Territoire de Belfort"},{"source":"q6623","name":"Le Douve"},{"source":"q10613","name":"Fort des Trois-Châtels"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

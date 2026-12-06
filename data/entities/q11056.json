@@ -1,1 +1,1 @@
-{"id":"q11056","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1679","name":"Anjou"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11056","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1679","name":"Anjou"},{"source":"q5110","name":"Anne de Bretagne"},{"source":"q7379","name":"Henri III de Montmorency"},{"source":"q10079","name":"Mayenne"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

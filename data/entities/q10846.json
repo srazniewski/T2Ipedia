@@ -1,1 +1,1 @@
-{"id":"q10846","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1645","name":"Ghent"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10846","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1645","name":"Ghent"},{"source":"q10030","name":"Leif Erikson"},{"source":"q10321","name":"Leire monasterioa"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

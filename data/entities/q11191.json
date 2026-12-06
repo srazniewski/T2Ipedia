@@ -1,1 +1,1 @@
-{"id":"q11191","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1701","name":"Oran"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11191","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1701","name":"Oran"},{"source":"q3810","name":"Islamic"},{"source":"q9206","name":"Aktau"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

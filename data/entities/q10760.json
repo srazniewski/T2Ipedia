@@ -1,1 +1,1 @@
-{"id":"q10760","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1628","name":"Riesling"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10760","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1628","name":"Riesling"},{"source":"q3238","name":"Mosel Riesling"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

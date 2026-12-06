@@ -1,1 +1,1 @@
-{"id":"q11855","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1832","name":"County of Burgundy"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11855","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1832","name":"County of Burgundy"},{"source":"q3381","name":"Vorpommern-Schwerin"},{"source":"q7704","name":"Cape [Ne]o [H]anden"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

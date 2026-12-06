@@ -1,1 +1,1 @@
-{"id":"q11184","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1700","name":"Gascogne"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11184","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1700","name":"Gascogne"},{"source":"q2639","name":"Southwestern France"},{"source":"q4151","name":"Basilica of Saint-Sernin"},{"source":"q6302","name":"Hautes-Pyrénées"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

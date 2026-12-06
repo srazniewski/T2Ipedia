@@ -1,1 +1,1 @@
-{"id":"q10732","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1625","name":"Colmar"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10732","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1625","name":"Colmar"},{"source":"q2008","name":"Albert Camus"},{"source":"q2020","name":"Neuilly-sur-Seine"},{"source":"q10493","name":"Leo XI"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

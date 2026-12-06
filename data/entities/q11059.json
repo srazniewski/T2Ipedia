@@ -1,1 +1,1 @@
-{"id":"q11059","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1679","name":"Anjou"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11059","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1679","name":"Anjou"},{"source":"q4286","name":"Sud-Ouest"},{"source":"q4469","name":"Roman Hispania"},{"source":"q9860","name":"Ilagot"},{"source":"q10624","name":"Philippine Islands"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

@@ -1,1 +1,1 @@
-{"id":"q11543","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1764","name":"Croatia"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11543","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1764","name":"Croatia"},{"source":"q3725","name":"Split"},{"source":"q4739","name":"Adriatic"},{"source":"q9397","name":"Travnik"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

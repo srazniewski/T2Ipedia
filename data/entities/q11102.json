@@ -1,1 +1,1 @@
-{"id":"q11102","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1685","name":"Louis II"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11102","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1685","name":"Louis II"},{"source":"q10409","name":"King Louis IX"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

@@ -1,1 +1,1 @@
-{"id":"q11172","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1699","name":"Languedoc"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11172","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1699","name":"Languedoc"},{"source":"q2284","name":"Occitania"},{"source":"q6299","name":"Le Tarn"},{"source":"q8870","name":"Département de la France"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

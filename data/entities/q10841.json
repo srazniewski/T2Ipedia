@@ -1,1 +1,1 @@
-{"id":"q10841","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1644","name":"Tiro"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q10841","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1644","name":"Tiro"},{"source":"q4681","name":"Censor"},{"source":"q4728","name":"Cingulum"},{"source":"q7442","name":"The Cross"},{"source":"q9764","name":"Occident"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

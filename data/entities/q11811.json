@@ -1,1 +1,1 @@
-{"id":"q11811","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1825","name":"Khoramut"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11811","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1825","name":"Khoramut"},{"source":"q2276","name":"Indo-European"},{"source":"q3795","name":"The Zagros"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

@@ -1,1 +1,1 @@
-{"id":"q12212","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1897","name":"Quebec"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q12212","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1897","name":"Quebec"},{"source":"q2596","name":"Arctic Cir"},{"source":"q4124","name":"Northern"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}

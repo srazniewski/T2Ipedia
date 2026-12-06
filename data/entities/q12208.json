@@ -1,1 +1,1 @@
-{"id":"q12208","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1897","name":"Quebec"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q12208","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1897","name":"Quebec"},{"source":"q5674","name":"Metro Line 3A"},{"source":"q10100","name":"Tour de l'Eco Jetté"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
