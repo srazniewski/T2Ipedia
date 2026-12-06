@@ -1,0 +1,37 @@
+{
+  "description": "Continuation of the original Paris-seeded VLMpedia crawl with an additional USD20 allocation. All available infographics OCR-processed; all discovered surface labels assigned a direct, associated, or explicitly marked context map position.",
+  "additional_budget_usd": 20,
+  "additional_recorded_api_usd": 19.403421999999104,
+  "additional_conservative_api_bound_usd": 19.931421999999102,
+  "stats": {
+    "entities": 12268,
+    "images": 1876,
+    "hotspots": 24501,
+    "imagesWithHotspots": 1734,
+    "geo": {
+      "direct": 3484,
+      "associated": 1587,
+      "context": 7197
+    },
+    "mentionEdges": 21843
+  },
+  "timings_seconds": {
+    "elicitation_including_caption_reading": 9073.774745941162,
+    "local_ocr_active_total": 6024.310861110687,
+    "local_ocr_overlapped_with_elicitation": 5930.978887319565,
+    "local_ocr_final_pass": 93.33197379112244,
+    "geolocation": 341.75450587272644,
+    "web_preparation": 270.3035547733307
+  },
+  "timing_note": "Elicitation includes GPT-4.1-mini caption reading needed for recursion. Local OCR creates clickable image frames. Some OCR runs concurrently with elicitation; active OCR durations must not be added to elicitation wall time to infer total elapsed time.",
+  "filesizes_bytes": {
+    "raw_png_images": 7538889188,
+    "raw_api_and_graph_records": 26315450,
+    "raw_kb_total": 7565204638,
+    "published_site": 491768987,
+    "published_images": 473273180,
+    "ocr_cache": 15752129,
+    "geolocation_cache": 529131494
+  },
+  "filesize_note": "Logical file sizes; excludes software dependencies and Git history. Raw KB consists of original PNGs, API records, ledger and graph. The website contains compressed WebP images."
+}

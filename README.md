@@ -3,19 +3,17 @@
 A world atlas and navigable infographic knowledge base, published at
 **https://srazniewski.github.io/VLMpedia/**.
 
-This pilot contains the **first 100 discovered entities** from the Paris-seeded
-FLUX 3 Image Klein crawl, with 99 available infographics. No new image-generation
-or OpenRouter calls are made to prepare or run the website.
+This website contains the complete published Paris-seeded FLUX 3 Image Klein crawl, including unexpanded frontier entities. Current counts and location methods are recorded in `data/catalog.json`. The original $5 crawl was continued with an additional $20 API budget. Local OCR and cached Wikipedia/Wikidata geocoding prepare the clickable atlas.
 
 ## Explore
 
-- **Atlas:** clustered markers for all 100 entities. Direct locations,
+- **Atlas:** clustered markers for all entities. Direct locations,
   associated places, and discovery-context fallbacks are distinguished.
 - **Entity pages:** original generated infographics compressed as WebP, with
   red clickable OCR frames over names mentioned in each image.
 - **Navigation:** linked names, incoming links, discovery breadcrumbs, search,
   stored assertion sentences, transcripts, downloads, and links back to the map.
-- Names outside the 100-entity pilot are displayed separately, without broken
+- Names outside the full collection are displayed separately, without broken
   links or ungenerated pages.
 
 These are **model assertions, including false ones**, not verified encyclopedia
@@ -35,7 +33,7 @@ no server-side routing, build step, API key, or backend is needed. Leaflet and
 markercluster are vendored. Map tiles come from OpenStreetMap; fonts from Google
 Fonts, with local system-font fallbacks.
 
-## Rebuild the pilot
+## Rebuild the collection
 
 The prepared data and images are committed. Rebuilding requires the original
 `infographic_queue_crawl` folder (not included here) containing `state.json` and

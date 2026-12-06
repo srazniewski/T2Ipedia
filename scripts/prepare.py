@@ -1,4 +1,4 @@
-"""Build the 100-entity static pilot from the original crawl and cached OCR.
+"""Build the full static collection from the crawl and cached OCR.
 
 No secrets, paid models, or generation requests. First run geocode.py, then
 ocr.py; this exporter also works before OCR finishes, with empty hotspot lists.
@@ -8,7 +8,7 @@ import json,sys,collections,concurrent.futures,urllib.request
 from PIL import Image
 HERE=Path(__file__).resolve().parents[1]
 LAB=Path(sys.argv[1]) if len(sys.argv)>1 else HERE.parent/'work/infographic_queue_crawl'
-state=json.loads((LAB/'state.json').read_text(encoding='utf-8'));nodes=state['nodes'][:100];ids={n['id'] for n in nodes}
+state=json.loads((LAB/'state.json').read_text(encoding='utf-8'));nodes=state['nodes'];ids={n['id'] for n in nodes}
 geos=json.loads((HERE/'data/geolocations.json').read_text(encoding='utf-8'))
 for path in ['data/entities','images/thumbs','vendor/images']:(HERE/path).mkdir(parents=True,exist_ok=True)
 mentions=collections.defaultdict(list);incoming=collections.defaultdict(list)
@@ -24,13 +24,17 @@ for path in (HERE.parent/'work/short_paper_data').glob('assertions_*.json'):
 for m in state['mentions']:
     if m['source'] in ids:mentions[m['source']].append({'target':m['target'],'name':m['literal_name']})
     if m['source'] in ids and m['target'] in ids:incoming[m['target']].append({'source':m['source'],'name':byid[m['source']]['name']})
+IMAGE_PROFILE='1400px-q80-v1'
+image_manifest=HERE/'.cache/web_image_profile.json'
+previous_profile=json.loads(image_manifest.read_text()).get('profile') if image_manifest.exists() else None
 def images(n):
     ident=n['id'];p=LAB/(ident+'.png');dest=HERE/'images'/(ident+'.webp')
-    if p.exists() and not dest.exists():
-        im=Image.open(p).convert('RGB');im.thumbnail((1800,1800));im.save(dest,'WEBP',quality=90,method=4)
+    if p.exists() and (not dest.exists() or previous_profile!=IMAGE_PROFILE):
+        im=Image.open(p).convert('RGB');im.thumbnail((1400,1400));im.save(dest,'WEBP',quality=80,method=4)
         im.thumbnail((400,300));im.save(HERE/'images/thumbs'/(ident+'.webp'),'WEBP',quality=78,method=4)
     return p.exists()
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:has_images=dict(zip([n['id'] for n in nodes],pool.map(images,nodes)))
+image_manifest.write_text(json.dumps({'profile':IMAGE_PROFILE}),encoding='utf-8')
 catalog=[];hotspots=0;with_boxes=0
 for n in nodes:
     ident=n['id'];has_image=has_images[ident];ocr=HERE/'.cache/ocr'/(ident+'.json')
@@ -40,10 +44,12 @@ for n in nodes:
     width,height=Image.open(LAB/(ident+'.png')).size if has_image else (0,0)
     record={'id':ident,'name':n['name'],'depth':n['depth'],'status':n['status'],'hasImage':has_image,'unknown':n.get('unknown_subject',False),'parent':n.get('first_parent'),'geo':geos[ident]}
     catalog.append(record)
-    detail={'id':ident,'text':n.get('literal_text',''),'assertions':assertions[ident],'outgoing':mentions[ident],'incoming':incoming[ident],'boxes':boxes,'width':width,'height':height,'sha256':n.get('image_sha256'),'ocrMethod':data.get('method')}
+    sentences=n.get('assertions') or assertions[ident]
+    literal=n.get('literal_text') or '\n'.join(line['text'] for line in data.get('lines',[]))
+    detail={'id':ident,'text':literal,'assertions':sentences,'outgoing':mentions[ident],'incoming':incoming[ident],'boxes':boxes,'width':width,'height':height,'sha256':n.get('image_sha256'),'ocrMethod':data.get('method'),'transcriptionSource':'GPT-4.1-mini' if n.get('literal_text') else 'RapidOCR fallback'}
     (HERE/'data/entities'/(ident+'.json')).write_text(json.dumps(detail,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 stats={'entities':len(nodes),'images':sum(has_images.values()),'hotspots':hotspots,'imagesWithHotspots':with_boxes,'geo':dict(collections.Counter(g['kind'] for g in geos.values())),'mentionEdges':sum(1 for m in state['mentions'] if m['source'] in ids and m['target'] in ids)}
-(HERE/'data/catalog.json').write_text(json.dumps({'title':'VLMpedia','seed':'Paris','model':'black-forest-labs/flux-3-image-klein','scope':'First 100 discovered entities','stats':stats,'entities':catalog},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+(HERE/'data/catalog.json').write_text(json.dumps({'title':'VLMpedia','seed':'Paris','model':'black-forest-labs/flux-3-image-klein','scope':'Full recursive collection, including unexpanded frontier entities','stats':stats,'entities':catalog},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 # Keep only matching pilot assertions from the existing offline extraction.
 sample=HERE.parent/'work/acl_short/data/assertion_sample.json'
 if sample.exists():(HERE/'data/assertion_sample.json').write_bytes(sample.read_bytes())

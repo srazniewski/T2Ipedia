@@ -3,7 +3,7 @@ from pathlib import Path
 import json,re,math
 HERE=Path(__file__).resolve().parents[1]
 c=json.loads((HERE/'data/catalog.json').read_text(encoding='utf-8'));entities=c['entities'];ids={e['id'] for e in entities}
-assert len(entities)==100 and len(ids)==100
+assert len(entities)>0 and len(ids)==len(entities)
 count=0;images=0
 for e in entities:
     d=json.loads((HERE/'data/entities'/(e['id']+'.json')).read_text(encoding='utf-8'))
@@ -11,6 +11,7 @@ for e in entities:
     assert e['geo']['kind'] in ['direct','associated','context']
     assert e['geo']['source'].startswith('https://')
     if e['hasImage']:
+        assert d.get('ocrMethod'),'Missing OCR: '+e['id']
         assert (HERE/'images'/(e['id']+'.webp')).is_file()
         assert (HERE/'images/thumbs'/(e['id']+'.webp')).is_file();images+=1
     for b in d['boxes']:
@@ -19,7 +20,7 @@ for e in entities:
         assert 0<=b['x']<100 and 0<=b['y']<100 and b['w']>0 and b['h']>0
         assert b['x']+b['w']<=100.01 and b['y']+b['h']<=100.01
         assert b['target'] in {n['target'] for n in d['outgoing']};count+=1
-assert count==c['stats']['hotspots'] and images==99
+assert count==c['stats']['hotspots'] and images==c['stats']['images']
 for name in ['leaflet.css','leaflet.js','MarkerCluster.css','leaflet.markercluster.js','leaflet.LICENSE','markercluster.LICENSE']:assert (HERE/'vendor'/name).is_file()
 # Check only publishable sources, never local credentials or ignored caches.
 for folder in ['data','scripts','assets','.github']:
@@ -27,4 +28,4 @@ for folder in ['data','scripts','assets','.github']:
         if p.is_file() and p.suffix in ['.py','.js','.json','.html','.yml']:
             assert not re.search(rb'sk-or-v1-[0-9a-f]{20,}',p.read_bytes()),str(p)
 assert count>0,'Run local OCR and re-export before publication.'
-print('PASS: 100 entities, 99 images, valid coordinates,',count,'bounded clickable links; no API credentials in site data.')
+print('PASS:',len(entities),'entities,',images,'images, valid coordinates,',count,'bounded clickable links; no API credentials in site data.')
