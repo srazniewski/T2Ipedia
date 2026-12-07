@@ -1,1 +1,1 @@
-{"id":"q11051","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1678","name":"Prussian"},{"source":"q1354","name":"Russia"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback"}
+{"id":"q11051","text":"","assertions":[],"outgoing":[],"incoming":[{"source":"q1678","name":"Prussian"}],"boxes":[],"width":0,"height":0,"sha256":null,"ocrMethod":null,"transcriptionSource":"RapidOCR fallback","mergedIncoming":[{"source":"q1354","name":"Russia","sourceImage":"q1729"}]}
