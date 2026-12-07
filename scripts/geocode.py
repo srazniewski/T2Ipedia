@@ -10,7 +10,7 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parents[1]
 STATE=Path(sys.argv[1]) if len(sys.argv)>1 else HERE.parent/'work/infographic_queue_crawl/state.json'
 CACHE=HERE/'.cache/geocoding';CACHE.mkdir(parents=True,exist_ok=True)
-UA='VLMpedia/0.1 (research atlas; https://github.com/srazniewski/VLMpedia)'
+UA='T2Ipedia/0.1 (research atlas; https://github.com/srazniewski/VLMpedia)'
 def request(base,args,key):
     # Content-keyed batches remain valid as the frontier grows.
     digest=hashlib.sha256(json.dumps([base,args],sort_keys=True).encode()).hexdigest()[:20]

@@ -1,7 +1,7 @@
-# VLMpedia
+# T2Ipedia
 
 A world atlas and navigable infographic knowledge base, published at
-**https://srazniewski.github.io/VLMpedia/**.
+**https://srazniewski.github.io/T2Ipedia/**.
 
 This website contains the complete published Paris-seeded FLUX 3 Image Klein crawl, including unexpanded frontier entities. Current counts and location methods are recorded in `data/catalog.json`. The original $5 crawl was continued with an additional $20 API budget. Local OCR and cached Wikipedia/Wikidata geocoding prepare the clickable atlas.
 
